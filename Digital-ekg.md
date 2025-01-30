@@ -1,4 +1,6 @@
 
+![vitalia-hub](https://github.com/user-attachments/assets/a16d8cf1-2a72-450f-b5aa-61ed9f6efc9a)
+
 
 Løsning for mottak og visining av EKG undersøkelser.
 
