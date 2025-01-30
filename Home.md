@@ -17,4 +17,5 @@ Kontakt: vitalia.helsedata@origo.oslo.kommune.no
 
 ## Infrastuktur
 
+![Infrastruktur _ Master - Frame 1](https://github.com/user-attachments/assets/88b366ca-b66b-4f22-9300-5a0cc9e5e73a)
 
