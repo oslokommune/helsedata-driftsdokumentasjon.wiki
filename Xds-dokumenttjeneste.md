@@ -1,0 +1,5 @@
+
+
+System for deling av dokumenter til Pasientens Journaldokumenter (PJD) fra Oslo kommune. PJD tilrettelegger for å dele journaldokumenter til helsepersonell via Kjernejournal og pasienten selv på Helsenorge. Les mer om Pasienten journaldokumenter på NHN sine nettsider: [Pasientens Journaldokumenter](https://www.nhn.no/tjenester/pasientens-journaldokumenter)
+
+Hovedmodulene i systemet er et dokumentregister og et dokumentlager. Registeret tar imot forespørsler fra Helsepersonell og Innbyggere via et nasjonalt koblingspunkt og returnerer dokumenter eller lister med dokumenter fra dokumentlageret for en pasient. Dokumentlageret får pulblisert dokumenter og metadata knyttet til disse dokumentene fra lokale fagsystem. Per dags dato er det kun ett fagsystem tilkoblet, CGM Vision. Publisering fra Vision skjer via en tjeneste driftet av Fagsystemavdelingen i Helseetaten. Denne tjenesten er ansvarlig for å hente dokumenter og metadata fra fagsystemet, henting skjer via en applikasjonsserver i Oslo sikker sone.
