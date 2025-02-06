@@ -2,8 +2,8 @@
 
 ## Team Informasjonsflyt
 Kontakt: informasjonsflyt.helsedata@origo.oslo.kommune.no
-- [IHE-XDS Dokumenttjeneste](https://github.com/oslokommune/helsedata-driftsdokumentasjon/wiki/Xds-dokumenttjeneste)
-- [ORB](https://github.com/oslokommune/helsedata-driftsdokumentasjon/wiki/ORB)
+- [Oslo Dokumentdeling](https://github.com/oslokommune/helsedata-driftsdokumentasjon/wiki/Oslo-Dokumentdeling)
+- [Oslo RelasjonsBygger (ORB)](https://github.com/oslokommune/helsedata-driftsdokumentasjon/wiki/ORB)
 - [CGM Vision landingsside](https://github.com/oslokommune/helsedata-driftsdokumentasjon/wiki/Vision-landingsside)
 
 ## Team Legvaktmottak
