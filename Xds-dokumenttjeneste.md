@@ -1,4 +1,4 @@
-![Dokumentdeling](https://github.com/user-attachments/assets/14916891-2675-456b-97ad-ec19cca875f6)
+![Dokumentdeling-oversikt](https://github.com/user-attachments/assets/7a0777d4-caf4-4ef1-9f3c-04a1891dee58)
 
 
 System for deling av dokumenter til Pasientens Journaldokumenter (PJD) fra Oslo kommune. PJD tilrettelegger for å dele journaldokumenter til helsepersonell via Kjernejournal og pasienten selv på Helsenorge. Les mer om Pasienten journaldokumenter på NHN sine nettsider: [Pasientens Journaldokumenter](https://www.nhn.no/tjenester/pasientens-journaldokumenter)
