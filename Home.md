@@ -1,4 +1,7 @@
-# Løsninger
+
+![image](https://github.com/user-attachments/assets/c7261a55-7fce-4a51-80ae-5bdd82e5b330)
+
+# Løsninger fra Helsedata
 
 ## Team Informasjonsflyt
 Kontakt: informasjonsflyt.helsedata@origo.oslo.kommune.no
