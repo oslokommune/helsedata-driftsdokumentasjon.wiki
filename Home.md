@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/c7261a55-7fce-4a51-80ae-5bdd82e5b330)
+![image](https://github.com/user-attachments/assets/87ea88b8-e825-459b-8fcd-ef8ddf9092b3)
 
 # Løsninger fra Helsedata
 
